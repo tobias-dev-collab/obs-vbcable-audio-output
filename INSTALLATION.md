@@ -11,7 +11,7 @@ Diese Anleitung führt dich Schritt für Schritt durch die komplette Einrichtung
 **Voraussetzungen**
 
 - Windows 10 oder Windows 11 (64 Bit)
-- OBS Studio 64 Bit, getestet mit Version **32.2.2** ([obsproject.com](https://obsproject.com/de/download))
+- OBS Studio 64 Bit, getestet mit Version **33.0.1** (ab Plugin-Version 0.4.0) ([obsproject.com](https://obsproject.com/de/download))
 - Administratorrechte auf dem PC
 
 So fließt der Ton am Ende:
@@ -156,7 +156,10 @@ Der Installer
    [vbcable-output] Module loaded.
    [vbcable-output] Using playback endpoint: CABLE Input (VB-Audio Virtual Cable)
    [vbcable-output] Audio output started (48 kHz, stereo, float).
+   [vbcable-output] Receiving audio from the OBS master mix (track 1).
    ```
+
+   Fehlt *CABLE Input*, listet das Plugin alle gefundenen Wiedergabegeräte im Log auf und versucht es alle 3 Sekunden erneut. Fällt das Gerät im Betrieb weg (z. B. nach einem Windows-Update oder Treiber-Neustart), verbindet es sich automatisch neu.
 
 ---
 
@@ -172,7 +175,8 @@ Der Installer
 | Ziel-Anwendung zeigt CABLE Output nicht | Anwendung/Browser komplett neu starten, nachdem VB-CABLE installiert wurde. |
 | Installer: „OBS läuft noch“ | OBS auch im Infobereich beenden oder im Task-Manager `obs64.exe` beenden. |
 
-Das Plugin öffnet *CABLE Input* einmalig beim Start von OBS. Wurde VB-CABLE erst danach installiert oder neu verbunden, OBS neu starten.
+| Ton fehlt nach einem Windows- oder OBS-Update | Prüfe in OBS, ob deine Mikrofon-/Audioquellen noch starten: Windows vergibt nach Updates manchmal neue Geräte-IDs (`Failed to enumerate device: 80070490` im Log). Dann in den Eigenschaften der Quelle das Gerät neu auswählen. |
+| Log: `No audio received from the OBS master mix yet` | Das Plugin bekommt von OBS keinen Ton. Plugin-Version zur OBS-Version prüfen (OBS 33 → Plugin ab 0.4.0) und OBS neu starten. |
 
 ---
 

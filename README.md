@@ -37,7 +37,7 @@ Kurzfassung:
 | | |
 |---|---|
 | Betriebssystem | Windows 10 / 11, 64 Bit |
-| OBS Studio | 32.x (gebaut gegen 32.2.2) |
+| OBS Studio | 33.x (gebaut gegen 33.0.1); für OBS 32 Release v0.3.0 verwenden |
 | Virtuelles Kabel | VB-Audio Virtual Cable (`CABLE Input …`) |
 
 ## Selbst bauen

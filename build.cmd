@@ -9,7 +9,7 @@ set "OUT=%ROOT%build"
 
 if not exist "%OBS_HEADERS%\obs-module.h" (
   echo OBS headers missing: %OBS_HEADERS%
-  echo Run: git clone --depth 1 --branch 32.2.2 https://github.com/obsproject/obs-studio.git third_party\obs-studio
+  echo Run: git clone --depth 1 --branch 33.0.1 https://github.com/obsproject/obs-studio.git third_party\obs-studio
   exit /b 1
 )
 if not exist "%OUT%" mkdir "%OUT%"

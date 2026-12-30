@@ -15,7 +15,7 @@ Das Plugin braucht keinen kompletten OBS-Build. Es reichen die **libobs-Header**
    ```bat
    git clone https://github.com/<user>/obs-vbcable-audio-output.git
    cd obs-vbcable-audio-output
-   git clone --depth 1 --branch 32.2.2 https://github.com/obsproject/obs-studio.git third_party\obs-studio
+   git clone --depth 1 --branch 33.0.1 https://github.com/obsproject/obs-studio.git third_party\obs-studio
    ```
 
 3. Bauen:

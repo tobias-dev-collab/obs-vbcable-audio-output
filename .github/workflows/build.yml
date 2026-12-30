@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 env:
-  OBS_VERSION: 32.2.2
+  OBS_VERSION: 33.0.1
 
 jobs:
   build:

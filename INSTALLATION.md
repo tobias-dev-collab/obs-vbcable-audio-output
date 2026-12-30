@@ -11,7 +11,7 @@ Diese Anleitung führt dich Schritt für Schritt durch die komplette Einrichtung
 **Voraussetzungen**
 
 - Windows 10 oder Windows 11 (64 Bit)
-- OBS Studio 64 Bit, getestet mit Version **33.0.1** (ab Plugin-Version 0.4.0) ([obsproject.com](https://obsproject.com/de/download))
+- OBS Studio 64 Bit, ab Plugin-Version 0.4.0 gebaut für Version **33.0.1** ([obsproject.com](https://obsproject.com/de/download))
 - Administratorrechte auf dem PC
 
 So fließt der Ton am Ende:
